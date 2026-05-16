@@ -7,7 +7,7 @@ import google.generativeai as genai
 from models.inference import predict
 
 # Configure Gemini client (reads GEMINI_API_KEY from env)
-genai.configure(api_key=os.getenv("GEMINI_API_KEY", "AIzaSyANFBnyP2err66sd9JSVR-dmg2hq8YjeLk"))
+genai.configure(api_key=os.getenv("GEMINI_API_KEY", ""))
 
 # Initialize model once
 model = genai.GenerativeModel("gemini-2.0-flash")  # or gemini-1.5-pro if you want higher quality
